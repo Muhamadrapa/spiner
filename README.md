@@ -1,0 +1,2 @@
+# spiner
+tugas sekolah spinner 
